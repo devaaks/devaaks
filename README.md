@@ -3,6 +3,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/forest-still.webp" />
+    <source type="image/avif" srcset="assets/forest.avif" />
     <img src="assets/forest.webp" width="100%" alt="A looping 3D film titled devaaks. A tumbleweed rolls over an empty desert. Then each GitHub contribution grows one tree, until 806 contributions make a forest with mountains, a waterfall, a lake, deer and a fox. A contribution calendar fills up in the corner. Night comes with northern lights, and the desert returns." />
   </picture>
 </p>
