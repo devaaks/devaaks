@@ -1,10 +1,23 @@
 <p align="right"><img src="https://visitor-badge.laobi.icu/badge?page_id=devaaks.devaaks" alt="Profile views" /></p>
 
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="A keyboard types devaaks into a terminal. The terminal prints: name Ashish Singh. Role: full-stack engineer and engineering lead, 10+ years. Career: a seed-stage startup in its early funding, then a growth startup whose revenue grew from thousands to millions, then an enterprise that is #1 on the Fortune 500 list. Worked with teams in the US, Berlin, Toronto, Montreal and India. Industries: payments, retail, AdTech, EdTech, AgTech, aviation and market intelligence. Builds AI apps, agents and workflows, distributed systems, web apps (front end and back end), mobile and desktop apps, and browser extensions. Open to Staff Engineer, AI Engineer and Founding Engineer roles." />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/forest-still.webp" />
+    <img src="assets/forest.webp" width="100%" alt="A looping 3D film titled devaaks. A tumbleweed rolls over an empty desert. Then each GitHub contribution grows one tree, until 806 contributions make a forest with mountains, a waterfall, a lake, deer and a fox. A contribution calendar fills up in the corner. Night comes with northern lights, and the desert returns." />
+  </picture>
 </p>
 
-<p align="center"><sub>Teal keys type my handle. Grey keys are the tools I build with. Time zone: EST (UTC−5).</sub></p>
+<p align="center"><sub>Every tree is one GitHub contribution, Dec 2025 to Dec 2026.</sub></p>
+
+### Ashish Singh
+
+**Full-stack engineer / Engineering lead, 10+ years.** Open to Staff Engineer, AI Engineer and Founding Engineer roles.
+
+- **Builds:** AI apps, agents & workflows · distributed systems · web apps (front end + back end) · mobile & desktop apps · browser extensions
+- **Tools:** Node.js · TypeScript · React · Python · AWS
+- **Career:** a seed-stage startup in its early funding → a growth startup, revenue from thousands to millions → an enterprise, #1 on the Fortune 500 list
+- **Industries:** payments, retail, AdTech, EdTech, AgTech, aviation, market intelligence
+- **Worked with:** teams in the US, Berlin, Toronto, Montreal & India. Time zone: EST (UTC−5).
 
 ### Open source I've shipped to
 
