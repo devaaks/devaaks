@@ -15,7 +15,7 @@
 **Full-stack engineer / Engineering lead, 10+ years.** Open to Staff Engineer, AI Engineer and Founding Engineer roles.
 
 - **Builds:** AI apps, agents & workflows · distributed systems · web apps (front end + back end) · mobile & desktop apps · browser extensions
-- **Tools:** Node.js · TypeScript · React · Python · AWS
+- **Stack:** whatever the problem needs.
 - **Career:** a seed-stage startup in its early funding → a growth startup, revenue from thousands to millions → an enterprise, #1 on the Fortune 500 list
 - **Industries:** payments, retail, AdTech, EdTech, AgTech, aviation, market intelligence
 - **Worked with:** teams in the US, Berlin, Toronto, Montreal & India. Time zone: EST (UTC−5).
